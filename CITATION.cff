@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it as below."
+type: software
+authors:
+  - family-names: "rTexty"
+title: "Mathematical Formalization of Cross-Domain Decision Strategy Transfer Based on Structural-Functional Invariants"
+version: "0.1.0"
+repository-code: "https://github.com/rTexty/crit-invariant-transfer"
+url: "https://github.com/rTexty/crit-invariant-transfer"
+license: MIT
